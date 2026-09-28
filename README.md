@@ -1,22 +1,7 @@
-<!--
-<h1>Hi, I'm Muhammad! <br/> <a href="https://github.com/Bambabaa">Programmer</a></h1>
-
-<h2>👨‍💻 Software Developer and Data Analyst </h2>
-
-
-<h2> 🤳 Connect with me:</h2>
-
-[<img color="white" align="left" alt="Sonko | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-[linkedin]: https://www.linkedin.com/in/mssonko-1372b7239/
--->
-
-
-
 <h1 align="center">Sonko here 🐊</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmZpaXZ5NTd5a3h3aW84aHhqZ3dqZzZlN2Z3eW10OGJzOHF3d2dmYiZlcD12MV9naWZzX3NlYXJjaCZjdD1z/26tn33aiTi1jkl6H6/giphy.gif" width="800"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmZpaXZ5NTd5a3h3aW84aHhqZ3dqZzZlN2Z3eW10OGJzOHF3d2dmYiZlcD12MV9naWZzX3NlYXJjaCZjdD1z/26tn33aiTi1jkl6H6/giphy.gif" alt="Animated coding banner" width="600"/>
 </p>
 
 ---
@@ -42,7 +27,11 @@ I'm a passionate developer who enjoys building, learning, and sharing. My journe
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-<!-- Add any other major tools/languages you use -->
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
@@ -55,42 +44,11 @@ I'm a passionate developer who enjoys building, learning, and sharing. My journe
 - 🧩 Enjoy solving interesting problems and sharing solutions
 
 ---
-<!--
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bambabaa&show_icons=true&theme=tokyonight" alt="Bambabaa's GitHub Stats"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Bambabaa&theme=tokyonight" alt="Bambabaa's GitHub streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bambabaa&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
-## 🗺️ How I Work
-
-- I love collaborating and learning from other developers.
-- I value clear documentation and maintainable code.
-- I’m always open to new ideas and feedback.
-
----
-
-## 📫 Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/your-link)
-- [Twitter](https://twitter.com/your-handle)
-- [Portfolio/Blog](https://your-portfolio.com)
--->
----
 
 <details>
   <summary>✨ Fun Facts</summary>
   <ul>
-    <li>My Bad Days Is When I Don't Git Commit.</li>
-
+    <li>My bad days are the ones without a commit.</li>
   </ul>
 </details>
 
