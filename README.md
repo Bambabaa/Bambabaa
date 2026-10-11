@@ -35,13 +35,23 @@ I'm a passionate developer who enjoys building, learning, and sharing. My journe
 
 ---
 
-## 🏆 Experience Highlights
+## 🛠️ Featured Projects
 
-- 🚀 Built automation tools that streamlined daily workflows for myself and others
-- 🔧 Maintained and improved legacy codebases, integrating new features and optimizing performance
-- 🤝 Collaborated on open-source projects and contributed to community documentation
-- 🌐 Developed web applications using modern frameworks and best practices
-- 🧩 Enjoy solving interesting problems and sharing solutions
+### 🤖 [pocket-option-mcp](https://github.com/Bambabaa/pocket-option-mcp)
+An MCP server that lets Claude read live market data, analyse strategy performance and queue actions for a trading bot.
+- Node.js MCP server over stdio, with a read-only connection to the bot's SQLite database and a separate database of its own for writes
+- Collects live market data through Puppeteer and Chrome DevTools, builds OHLC candles and calculates indicators
+- Tools for performance stats, signal validation and health checks, plus a dashboard and a test suite
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat&logo=puppeteer&logoColor=white)
+
+### ⚽ [scrapycsrape](https://github.com/Bambabaa/scrapycsrape)
+Football match-data scrapers for FotMob, SofaScore and LiveScore (plus [Flashscore](https://github.com/Bambabaa/flashscore)).
+- Pulls xG, shots, possession, passing and player metrics into structured JSON
+- Works through competitions from country to league to season to match
+- Jupyter notebooks for exploring and combining the data
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 ---
 
