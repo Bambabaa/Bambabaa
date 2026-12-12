@@ -1,0 +1,94 @@
+task,feature,tv_computable,auc,lo,hi,direction,p,q_bh
+A_eaten_vs_pulled,size_x_thr,N (book),0.753,0.735,0.766,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,size,N (book),0.699,0.676,0.722,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,speed30_toward,Y,0.658,0.642,0.673,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,dist_ticks,Y,0.353,0.336,0.371,higher → less eaten,0.0025,0.0045
+A_eaten_vs_pulled,ntr30,Y,0.63,0.612,0.644,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,vol30,Y,0.627,0.612,0.643,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,between_size,N (book),0.377,0.365,0.393,higher → less eaten,0.0025,0.0045
+A_eaten_vs_pulled,range300,Y,0.62,0.587,0.645,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,delta30_toward,Y,0.612,0.597,0.626,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,changes30,N (book),0.607,0.582,0.63,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,speed120_toward,Y,0.606,0.589,0.619,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,vol300,Y,0.6,0.576,0.618,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,approach_any,Y,0.59,0.578,0.601,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,delta300_toward,Y,0.566,0.548,0.582,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,other_walls_side,N (book),0.554,0.532,0.575,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,round20,Y,0.45,0.434,0.463,higher → less eaten,0.0025,0.0045
+A_eaten_vs_pulled,prior_pulled_share,N (book),0.452,0.437,0.47,higher → less eaten,0.0025,0.0045
+A_eaten_vs_pulled,size_cv,N (book),0.546,0.513,0.573,higher → more eaten,0.0075,0.0118
+A_eaten_vs_pulled,round4,Y,0.454,0.441,0.467,higher → less eaten,0.0025,0.0045
+A_eaten_vs_pulled,rth,Y,0.53,0.513,0.548,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,size_rank_side,N (book),0.471,0.451,0.488,higher → less eaten,0.0025,0.0045
+A_eaten_vs_pulled,prior_walls_price30m,N (book),0.471,0.454,0.487,higher → less eaten,0.0075,0.0118
+A_eaten_vs_pulled,own_band,N (book),0.526,0.506,0.548,higher → more eaten,0.0025,0.0045
+A_eaten_vs_pulled,band_imb,N (book),0.522,0.497,0.55,higher → more eaten,0.0825,0.1112
+A_eaten_vs_pulled,absdelta30_share,Y,0.48,0.462,0.497,higher → less eaten,0.0175,0.0258
+A_eaten_vs_pulled,near_pm2,N (book),0.513,0.502,0.53,higher → more eaten,0.0425,0.0599
+A_eaten_vs_pulled,side_ask,Y,0.492,0.472,0.516,higher → less eaten,0.4875,0.5205
+A_eaten_vs_pulled,spread,N (book),0.492,0.473,0.509,higher → less eaten,0.3675,0.4118
+A_eaten_vs_pulled,opp_band,N (book),0.504,0.478,0.528,higher → more eaten,0.7125,0.7445
+A_eaten_vs_pulled,grow30,N (book),0.499,0.489,0.506,higher → less eaten,0.7525,0.769
+A_eaten_vs_pulled,l3_imb_toward,N (book),0.5,0.49,0.513,higher → less eaten,0.8625,0.8625
+B_price_moves_away,dist_ticks,Y,0.741,0.729,0.753,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,between_size,N (book),0.673,0.655,0.695,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,changes30,N (book),0.446,0.433,0.462,higher → less price moved away,0.0025,0.0045
+B_price_moves_away,prior_walls_price30m,N (book),0.55,0.536,0.565,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,size_x_thr,N (book),0.549,0.538,0.556,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,prior_pulled_share,N (book),0.539,0.527,0.551,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,grow30,N (book),0.535,0.523,0.545,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,size_cv,N (book),0.467,0.453,0.483,higher → less price moved away,0.0025,0.0045
+B_price_moves_away,near_pm2,N (book),0.467,0.453,0.479,higher → less price moved away,0.0025,0.0045
+B_price_moves_away,size,N (book),0.531,0.52,0.546,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,round4,Y,0.53,0.525,0.534,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,round20,Y,0.527,0.511,0.543,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,speed30_toward,Y,0.477,0.461,0.492,higher → less price moved away,0.0025,0.0045
+B_price_moves_away,size_rank_side,N (book),0.479,0.466,0.492,higher → less price moved away,0.0025,0.0045
+B_price_moves_away,l3_imb_toward,N (book),0.519,0.512,0.527,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,side_ask,Y,0.517,0.505,0.529,higher → more price moved away,0.0025,0.0045
+B_price_moves_away,spread,N (book),0.517,0.5,0.529,higher → more price moved away,0.0525,0.0729
+B_price_moves_away,delta300_toward,Y,0.516,0.503,0.528,higher → more price moved away,0.0125,0.0188
+B_price_moves_away,absdelta30_share,Y,0.485,0.477,0.492,higher → less price moved away,0.0075,0.0118
+B_price_moves_away,vol30,Y,0.513,0.498,0.528,higher → more price moved away,0.0925,0.1212
+B_price_moves_away,ntr30,Y,0.513,0.497,0.531,higher → more price moved away,0.1525,0.1866
+B_price_moves_away,range300,Y,0.511,0.503,0.519,higher → more price moved away,0.0125,0.0188
+B_price_moves_away,approach_any,Y,0.51,0.499,0.519,higher → more price moved away,0.0925,0.1212
+B_price_moves_away,own_band,N (book),0.491,0.479,0.507,higher → less price moved away,0.3025,0.3431
+B_price_moves_away,band_imb,N (book),0.491,0.483,0.498,higher → less price moved away,0.0075,0.0118
+B_price_moves_away,rth,Y,0.509,0.497,0.522,higher → more price moved away,0.1625,0.1938
+B_price_moves_away,vol300,Y,0.508,0.496,0.521,higher → more price moved away,0.2025,0.2384
+B_price_moves_away,other_walls_side,N (book),0.492,0.476,0.507,higher → less price moved away,0.3975,0.4401
+B_price_moves_away,delta30_toward,Y,0.494,0.481,0.505,higher → less price moved away,0.4475,0.4893
+B_price_moves_away,opp_band,N (book),0.503,0.494,0.515,higher → more price moved away,0.4925,0.5205
+B_price_moves_away,speed120_toward,Y,0.503,0.487,0.519,higher → more price moved away,0.7325,0.7569
+C_survives_60s_more,vol300,Y,0.41,0.377,0.437,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,range300,Y,0.415,0.392,0.438,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,size_x_thr,N (book),0.577,0.568,0.585,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,ntr30,Y,0.437,0.41,0.465,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,rth,Y,0.44,0.42,0.457,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,vol30,Y,0.441,0.408,0.467,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,absdelta30_share,Y,0.555,0.538,0.577,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,size,N (book),0.546,0.531,0.56,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,speed30_toward,Y,0.54,0.522,0.563,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,prior_walls_price30m,N (book),0.538,0.528,0.548,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,changes30,N (book),0.468,0.452,0.487,higher → less lives >60 s more,0.0075,0.0118
+C_survives_60s_more,dist_ticks,Y,0.471,0.46,0.48,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,prior_pulled_share,N (book),0.526,0.517,0.533,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,between_size,N (book),0.475,0.452,0.49,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,opp_band,N (book),0.475,0.445,0.498,higher → less lives >60 s more,0.0375,0.0537
+C_survives_60s_more,approach_any,Y,0.525,0.507,0.541,higher → more lives >60 s more,0.0075,0.0118
+C_survives_60s_more,delta30_toward,Y,0.524,0.507,0.542,higher → more lives >60 s more,0.0075,0.0118
+C_survives_60s_more,round20,Y,0.477,0.466,0.488,higher → less lives >60 s more,0.0025,0.0045
+C_survives_60s_more,near_pm2,N (book),0.477,0.453,0.494,higher → less lives >60 s more,0.0125,0.0188
+C_survives_60s_more,size_cv,N (book),0.484,0.468,0.502,higher → less lives >60 s more,0.1225,0.1519
+C_survives_60s_more,own_band,N (book),0.484,0.459,0.505,higher → less lives >60 s more,0.1225,0.1519
+C_survives_60s_more,band_imb,N (book),0.516,0.502,0.53,higher → more lives >60 s more,0.0225,0.0327
+C_survives_60s_more,spread,N (book),0.515,0.492,0.541,higher → more lives >60 s more,0.1625,0.1938
+C_survives_60s_more,speed120_toward,Y,0.514,0.498,0.532,higher → more lives >60 s more,0.1075,0.1389
+C_survives_60s_more,other_walls_side,N (book),0.514,0.504,0.523,higher → more lives >60 s more,0.0025,0.0045
+C_survives_60s_more,grow30,N (book),0.513,0.498,0.524,higher → more lives >60 s more,0.0775,0.106
+C_survives_60s_more,delta300_toward,Y,0.512,0.494,0.529,higher → more lives >60 s more,0.2675,0.311
+C_survives_60s_more,side_ask,Y,0.492,0.48,0.503,higher → less lives >60 s more,0.1175,0.1497
+C_survives_60s_more,round4,Y,0.492,0.477,0.505,higher → less lives >60 s more,0.2875,0.3301
+C_survives_60s_more,size_rank_side,N (book),0.496,0.484,0.507,higher → less lives >60 s more,0.4525,0.4893
+C_survives_60s_more,l3_imb_toward,N (book),0.499,0.484,0.515,higher → less lives >60 s more,0.7725,0.7809
