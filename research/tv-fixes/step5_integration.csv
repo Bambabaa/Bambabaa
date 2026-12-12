@@ -1,0 +1,13 @@
+row,current_error,proposed_change,new_error,touches_export_plot,needs_book
+"Trend (chart, 10-bar breakout)",52.8% [50–56] n 9632,none found: no TV condition moved the error away from ~50%,–,N,N
+Trend 15 bars,51.4% [50–53] n 9632,none found (≈ coin flip on forward flow),–,N,N
+State (stretch),Stretched 57.1% · Strong 57.5% · Building 52.3% · Weak 44.9% · Tired 50.6%,none found; 'Stretched' and 'Strong' are wrong more often than 'Weak' (flow tends not to persist after them),–,N,N
+Pressure 6 bars,31.1% [28–34] n 9623,"footprint delta (request.footprint, Footprint engine) as a panel-only series",0.0% (by construction) · 15 s: 31.2%,"N if panel-only; Y if the engine delta is switched (Buy/Sell volume, bins, Sent rows) → add new plots instead",N (needs TV Premium footprint + seconds data)
+Pressure 12 bars,33.1% [30–36] n 9638,"footprint delta (request.footprint, Footprint engine) as a panel-only series",0.0% · 15 s: 31.7%,N if panel-only; else Y,N (TV footprint)
+Latest bubble (followed / absorbed / stalled),followed 63.6% [61–67] n 407 · absorbed 36.6% [32–41] n 134,"none of the 4 TV filters helped (bin ≥ 2: +3 pp, not significant); the bubble source is the real lever",–,N,refill check itself needs the book (platform feature)
+Strongest · burst,burst Δ side 28.6% [27–30] n 1158 · strongest 5m side 15.2% [12–19] n 2462,"footprint delta (request.footprint, Footprint engine)",0% by construction,"Y (Burst Δ %, Bubble bin) → add new plots",N (TV footprint)
+Session CVD,33.8% [31–37] n 9638,"footprint delta (request.footprint, Footprint engine) as a panel-only series",0.0% · 15 s: 32.7%,N if panel-only (CVD is not plotted; 'CVD absorbed' export reads the engine CVD),N (TV footprint)
+Aggression,8 bars 53.4% [51–56] n 9660 · 15 bars 54.7% [52–58] n 9660,window 5 bars (panel calibration),37.8% [36–39] n 9660,N (panel window; 'Sent aggression' export uses the 30-min engine window),N
+Effort → result,85.0% [71–95] n 60,"footprint delta (request.footprint, Footprint engine)",1.3% (n 297) · 15 s: 56.2%,Y ('Sent effort code') → add a new plot,N (TV footprint)
+Conviction slow / fast,slow 51.7% [48–55] n 5752 · fast 53.1% [51–56] n 6447,"footprint delta, or 'side only when both votes agree'",footprint 49.2% / 49.9% · both agree 52.8% / 53.9%,N (panel); 'Sent conviction' export unchanged,N
+Peers,not testable here,–,–,N,–
