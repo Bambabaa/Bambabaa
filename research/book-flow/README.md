@@ -16,3 +16,17 @@ Method:
 - models from `research/wall-model/model.py`.
 
 No raw data is stored here.
+
+## Book-only study
+
+Scripts: `book.py` and `book_chart.py`.
+
+It tests which book components carry information about the next 1-300 s:
+- queue imbalance
+- volume grid
+- order-flow imbalance (OFI)
+- depth change
+- executions
+- recent mid move
+
+The candle features are not used.
