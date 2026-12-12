@@ -1,0 +1,86 @@
+{
+ "days": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "fixed": {
+  "n": 527,
+  "expectancy_ticks_gross": -2.326,
+  "expectancy_usd_net": -16.13,
+  "win_rate": 0.416,
+  "profit_factor": 0.478,
+  "net_usd": -8501.5,
+  "max_dd_usd": 8686.5,
+  "daily_sharpe_ann": -142.75,
+  "days": 9,
+  "trades_per_day": 58.6
+ },
+ "walk_forward": {
+  "n": 325,
+  "expectancy_ticks_gross": -2.403,
+  "expectancy_usd_net": -16.52,
+  "win_rate": 0.412,
+  "profit_factor": 0.47,
+  "net_usd": -5367.5,
+  "max_dd_usd": 5471.5,
+  "daily_sharpe_ann": -60.0,
+  "days": 6,
+  "trades_per_day": 54.2
+ },
+ "wf_choices": [
+  {
+   "test_day": "2026-12-04",
+   "window_s": 5,
+   "z_entry": 3.5,
+   "train_expectancy_ticks": -0.761
+  },
+  {
+   "test_day": "2026-12-07",
+   "window_s": 5,
+   "z_entry": 3.5,
+   "train_expectancy_ticks": -1.123
+  },
+  {
+   "test_day": "2026-12-08",
+   "window_s": 5,
+   "z_entry": 3.5,
+   "train_expectancy_ticks": -1.454
+  },
+  {
+   "test_day": "2026-12-09",
+   "window_s": 10,
+   "z_entry": 3.5,
+   "train_expectancy_ticks": -1.154
+  },
+  {
+   "test_day": "2026-12-10",
+   "window_s": 5,
+   "z_entry": 3.5,
+   "train_expectancy_ticks": -1.402
+  },
+  {
+   "test_day": "2026-12-11",
+   "window_s": 10,
+   "z_entry": 3.5,
+   "train_expectancy_ticks": -1.528
+  }
+ ],
+ "shuffle": {
+  "observed_expectancy_ticks": -2.326,
+  "null_mean": -2.58,
+  "null_p95": -1.977,
+  "p": 0.2392
+ },
+ "exit_reasons": {
+  "target": 219,
+  "stop": 308,
+  "time": 0
+ }
+}

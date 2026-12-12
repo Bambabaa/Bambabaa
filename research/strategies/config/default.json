@@ -1,0 +1,10 @@
+{
+  "instrument": {"symbol": "NQ", "tick": 0.25, "tick_value_usd": 5.0, "commission_rt_usd": 4.50},
+  "sessions_ct": {"globex_open": "17:00", "globex_close": "16:00", "rth_open": "08:30", "rth_close": "15:00"},
+  "execution": {"latency_ms": 50, "slippage_ticks_market": 1, "target_fill": "trade_through", "max_position": 1,
+                "daily_loss_limit_usd": 1000, "cooldown_s": 30, "flat_before_close_min": 5},
+  "s01_delta_burst": {"window_s": 10, "z_entry": 3.0, "z_lookback_s": 1800, "min_move_ticks": 2, "min_trades": 20,
+                      "stop_ticks": 8, "target_ticks": 8, "max_hold_s": 60, "rth_only": true},
+  "walk_forward": {"min_train_days": 3, "grid": {"window_s": [5, 10, 30], "z_entry": [2.5, 3.0, 3.5]}, "select_by": "expectancy_ticks", "min_trades": 30},
+  "validation": {"shuffle_runs": 300, "seed": 7, "fdr_q": 0.05}
+}
